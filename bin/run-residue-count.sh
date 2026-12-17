@@ -11,8 +11,7 @@ MASTER=yarn
 SRC=$(realpath $SCRIPT_DIR/../src/residue-count.py)
 INPUT=hdfs:///user/camacho/nr.80.parquet
 SPARK_HOME=/usr/local/spark/2.3.2
-#JARS=$SPARK_HOME/jars/snappy-0.2.jar,$SPARK_HOME/jars/snappy-java-1.1.2.6.jar
-JARS=$SPARK_HOME/jars/snappy-java-1.1.2.6.jar
+JARS=$SPARK_HOME/jars/snappy-java-1.1.10.9.jar
 SNAPPY_OPTS='-Dorg.xerial.snappy.lib.name=libsnappyjava.jnilib -Dorg.xerial.snappy.tempdir=/tmp '
 
 set -x

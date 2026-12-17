@@ -12,9 +12,6 @@ MAIN_CLASS=gov.nih.nlm.ncbi.app.ResidueCount
 JAR=$(find target -type f -name "*.jar")
 INPUT=hdfs:///user/camacho/nr.80.parquet
 SPARK_HOME=/usr/local/spark/2.3.2
-#JARS=$SPARK_HOME/jars/snappy-0.2.jar,$SPARK_HOME/jars/snappy-java-1.1.2.6.jar
-#JARS=$SPARK_HOME/jars/snappy-java-1.1.2.6.jar
-#SNAPPY_OPTS='-Dorg.xerial.snappy.lib.name=libsnappyjava.jnilib -Dorg.xerial.snappy.tempdir=/tmp '
 
 set -x
 export SPARK_PRINT_LAUNCH_COMMAND=1
